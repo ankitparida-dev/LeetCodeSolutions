@@ -12,6 +12,6 @@ class Solution {
         for(int i=0;i<k;i++){
             arr[i]=pq.poll();
         }
-        return arr;
-    }
+    return arr;
+}
 }
