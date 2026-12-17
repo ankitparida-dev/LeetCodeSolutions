@@ -4,7 +4,7 @@ class Solution {
         int minprice=prices[0];
         for(int i=1;i<prices.length;i++){
             if(prices[i]<prices[i-1]){
-               minprice=prices[i];
+                minprice=prices[i];
             }
             else if(prices[i]>prices[i-1]){
                 ans+=prices[i]-prices[i-1];
