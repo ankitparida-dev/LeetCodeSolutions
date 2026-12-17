@@ -325,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0705-design-hashset](https://github.com/Ankit087-acer/LeetCodeSolutions/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Ankit087-acer/LeetCodeSolutions/tree/master/0706-design-hashmap) |
 | [0713-subarray-product-less-than-k](https://github.com/Ankit087-acer/LeetCodeSolutions/tree/master/0713-subarray-product-less-than-k) |
+| [0720-longest-word-in-dictionary](https://github.com/Ankit087-acer/LeetCodeSolutions/tree/master/0720-longest-word-in-dictionary) |
 | [0729-my-calendar-i](https://github.com/Ankit087-acer/LeetCodeSolutions/tree/master/0729-my-calendar-i) |
 | [0733-flood-fill](https://github.com/Ankit087-acer/LeetCodeSolutions/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/Ankit087-acer/LeetCodeSolutions/tree/master/0735-asteroid-collision) |
@@ -444,6 +445,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/Ankit087-acer/LeetCodeSolutions/tree/master/0692-top-k-frequent-words) |
 | [0705-design-hashset](https://github.com/Ankit087-acer/LeetCodeSolutions/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Ankit087-acer/LeetCodeSolutions/tree/master/0706-design-hashmap) |
+| [0720-longest-word-in-dictionary](https://github.com/Ankit087-acer/LeetCodeSolutions/tree/master/0720-longest-word-in-dictionary) |
 | [0763-partition-labels](https://github.com/Ankit087-acer/LeetCodeSolutions/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/Ankit087-acer/LeetCodeSolutions/tree/master/0767-reorganize-string) |
 | [0771-jewels-and-stones](https://github.com/Ankit087-acer/LeetCodeSolutions/tree/master/0771-jewels-and-stones) |
@@ -580,6 +582,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/Ankit087-acer/LeetCodeSolutions/tree/master/0621-task-scheduler) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ankit087-acer/LeetCodeSolutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0692-top-k-frequent-words](https://github.com/Ankit087-acer/LeetCodeSolutions/tree/master/0692-top-k-frequent-words) |
+| [0720-longest-word-in-dictionary](https://github.com/Ankit087-acer/LeetCodeSolutions/tree/master/0720-longest-word-in-dictionary) |
 | [0767-reorganize-string](https://github.com/Ankit087-acer/LeetCodeSolutions/tree/master/0767-reorganize-string) |
 | [0912-sort-an-array](https://github.com/Ankit087-acer/LeetCodeSolutions/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/Ankit087-acer/LeetCodeSolutions/tree/master/0973-k-closest-points-to-origin) |
@@ -652,6 +655,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0686-repeated-string-match](https://github.com/Ankit087-acer/LeetCodeSolutions/tree/master/0686-repeated-string-match) |
 | [0692-top-k-frequent-words](https://github.com/Ankit087-acer/LeetCodeSolutions/tree/master/0692-top-k-frequent-words) |
 | [0709-to-lower-case](https://github.com/Ankit087-acer/LeetCodeSolutions/tree/master/0709-to-lower-case) |
+| [0720-longest-word-in-dictionary](https://github.com/Ankit087-acer/LeetCodeSolutions/tree/master/0720-longest-word-in-dictionary) |
 | [0763-partition-labels](https://github.com/Ankit087-acer/LeetCodeSolutions/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/Ankit087-acer/LeetCodeSolutions/tree/master/0767-reorganize-string) |
 | [0771-jewels-and-stones](https://github.com/Ankit087-acer/LeetCodeSolutions/tree/master/0771-jewels-and-stones) |
@@ -1071,6 +1075,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0208-implement-trie-prefix-tree](https://github.com/Ankit087-acer/LeetCodeSolutions/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/Ankit087-acer/LeetCodeSolutions/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0692-top-k-frequent-words](https://github.com/Ankit087-acer/LeetCodeSolutions/tree/master/0692-top-k-frequent-words) |
+| [0720-longest-word-in-dictionary](https://github.com/Ankit087-acer/LeetCodeSolutions/tree/master/0720-longest-word-in-dictionary) |
 ## Minimax
 |  |
 | ------- |
