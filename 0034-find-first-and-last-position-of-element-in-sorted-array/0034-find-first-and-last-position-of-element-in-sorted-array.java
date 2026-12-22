@@ -1,46 +1,45 @@
 class Solution {
-    public int firstPoistion(int[] arr,int target){
-        int low=0;
-        int high=arr.length-1;
-        int ans=-1;
-        while(low<=high){
+    public int first(int[] nums,int target){
+         int low=0;
+         int high=nums.length-1;
+         int ans=-1;
+         while(low<=high){
             int mid=low+(high-low)/2;
-            if(arr[mid]==target){
+            if(nums[mid]==target){
                 ans=mid;
                 high=mid-1;
             }
-            else if(arr[mid]<target){
+            else if(nums[mid]<target){
                 low=mid+1;
             }
             else{
                 high=mid-1;
             }
-        }
-        return ans;
+         }
+         return ans;
     }
-    public int lastPoistion(int[] arr,int target){
-        int low=0;
-        int high=arr.length-1;
-        int ans=-1;
-        while(low<=high){
+    public int last(int[] nums,int target){
+             int low=0;
+         int high=nums.length-1;
+         int ans=-1;
+         while(low<=high){
             int mid=low+(high-low)/2;
-            if(arr[mid]==target){
+            if(nums[mid]==target){
                 ans=mid;
                 low=mid+1;
             }
-            else if(arr[mid]<target){
+            else if(nums[mid]<target){
                 low=mid+1;
             }
             else{
                 high=mid-1;
             }
-        }
-        return ans;
+         }
+         return ans;
     }
-    
     public int[] searchRange(int[] nums, int target) {
-      int first=firstPoistion(nums,target);
-      int last=lastPoistion(nums,target);
-      return new int[]{first,last};
+        int f=first(nums,target);
+        int l=last(nums,target);
+        return new int[]{f,l};
     }
 }
