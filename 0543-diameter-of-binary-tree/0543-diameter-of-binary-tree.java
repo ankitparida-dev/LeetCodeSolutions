@@ -21,12 +21,12 @@ class Solution {
         }
         int left=diameter(root.left);
         int right=diameter(root.right);
-        ans=Math.max(ans,left+right);
+        ans=Math.max(ans,right+left);
         return 1+Math.max(left,right);
     }
     public int diameterOfBinaryTree(TreeNode root) {
-       ans=0;
-       int res=diameter(root);
-       return ans;
+     ans=0;
+     int res=diameter(root);
+     return ans;
     }
 }
