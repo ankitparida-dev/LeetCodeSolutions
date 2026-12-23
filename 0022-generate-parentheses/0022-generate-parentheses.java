@@ -1,19 +1,19 @@
 class Solution {
-    public void solve(String pair,int open,int close,int n,List<String> res){
-             if(pair.length()==2*n){
-                res.add(pair);
-                return;
-             }
-             if(open<n){
-                solve(pair+"(",open+1,close,n,res);
-             }
-             if(close<open){
-                solve(pair+")",open,close+1,n,res);
-             }
+   public void solve(List <String> res,String pair,int open,int close,int n){
+    if(pair.length()==2*n){
+        res.add(pair);
+        return;
     }
+    if(open<n){
+        solve(res,pair+"(",open+1,close,n);
+    }
+    if(close<open){
+        solve(res,pair+")",open,close+1,n);
+    }
+   }
     public List<String> generateParenthesis(int n) {
-        List <String> res=new ArrayList<>();
-        solve("",0,0,n,res);
-        return res;
+       List <String> res=new ArrayList<>();
+       solve(res,"",0,0,n);
+       return res;
     }
 }
