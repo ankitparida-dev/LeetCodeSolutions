@@ -3,10 +3,10 @@ class Solution {
        int left=0,right=height.length-1;
        int maxArea=0;
        while(left<right){
-        int h=Math.min(height[left],height[right]);
         int width=right-left;
+        int h=Math.min(height[right],height[left]);
         int area=width*h;
-        maxArea=Math.max(maxArea,area);
+        maxArea=Math.max(area,maxArea);
         if(height[left]<height[right]){
             left++;
         }
