@@ -1,9 +1,9 @@
 class Solution {
-    public int first(int[] nums,int target){
-         int low=0;
-         int high=nums.length-1;
-         int ans=-1;
-         while(low<=high){
+    public int firstPoistion(int[] nums,int target){
+        int low=0;
+        int high=nums.length-1;
+        int ans=-1;
+        while(low<=high){
             int mid=low+(high-low)/2;
             if(nums[mid]==target){
                 ans=mid;
@@ -15,14 +15,14 @@ class Solution {
             else{
                 high=mid-1;
             }
-         }
-         return ans;
+        }
+        return ans;
     }
-    public int last(int[] nums,int target){
-             int low=0;
-         int high=nums.length-1;
-         int ans=-1;
-         while(low<=high){
+    public int lastPoistion(int []nums,int target){
+        int low=0;
+        int high=nums.length-1;
+        int ans=-1;
+        while(low<=high){
             int mid=low+(high-low)/2;
             if(nums[mid]==target){
                 ans=mid;
@@ -34,12 +34,12 @@ class Solution {
             else{
                 high=mid-1;
             }
-         }
-         return ans;
+        }
+        return ans;
     }
     public int[] searchRange(int[] nums, int target) {
-        int f=first(nums,target);
-        int l=last(nums,target);
-        return new int[]{f,l};
+      int first=firstPoistion(nums,target);
+      int last=lastPoistion(nums,target);
+      return new int[]{first,last};
     }
 }
